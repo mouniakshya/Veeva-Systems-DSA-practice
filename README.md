@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3099-harshad-number](https://github.com/mouniakshya/Veeva-Systems/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mouniakshya/Veeva-Systems/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/mouniakshya/Veeva-Systems/tree/master/3360-stone-removal-game) |
+| [3536-maximum-product-of-two-digits](https://github.com/mouniakshya/Veeva-Systems/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mouniakshya/Veeva-Systems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mouniakshya/Veeva-Systems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mouniakshya/Veeva-Systems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -455,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/mouniakshya/Veeva-Systems/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/mouniakshya/Veeva-Systems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2974-minimum-number-game](https://github.com/mouniakshya/Veeva-Systems/tree/master/2974-minimum-number-game) |
+| [3536-maximum-product-of-two-digits](https://github.com/mouniakshya/Veeva-Systems/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/mouniakshya/Veeva-Systems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mouniakshya/Veeva-Systems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bucket Sort
