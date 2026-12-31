@@ -708,4 +708,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/mouniakshya/Veeva-Systems/tree/master/0836-rectangle-overlap) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/mouniakshya/Veeva-Systems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
